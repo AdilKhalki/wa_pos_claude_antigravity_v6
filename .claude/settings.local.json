@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer show:*)",
+      "Bash(php artisan:*)",
+      "Bash(php:*)",
+      "Bash(grep:*)",
+      "Bash(\"/e/______laravel Project 2026/wa_pos_claud_antigravity_v6/resources/views/layouts/blank.blade.php\":*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(mysql:*)",
+      "Bash(sed:*)"
+    ]
+  }
+}
